@@ -19,6 +19,7 @@ A collection of professional certifications and completed courses reflecting my 
 ## 🌱 Professional & Soft Skills Certifications
 
 - [3RI AWS & DevOps](https://github.com/trjade/certifications/blob/main/certifications/3RI%20AWS%20%26%20DevOps.pdf)
+- [Scrum Certificate](https://github.com/trjade/certifications/blob/main/certifications/Scrum%20Certificate.pdf)
 
 ---
 
