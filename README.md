@@ -18,7 +18,7 @@ A collection of professional certifications and completed courses reflecting my 
 
 ## 🌱 Professional & Soft Skills Certifications
 
-*Additional professional development certificates will be listed here.*
+- [3RI AWS & DevOps](https://github.com/trjade/certifications/blob/main/certifications/3RI%20AWS%20%26%20DevOps.pdf)
 
 ---
 
